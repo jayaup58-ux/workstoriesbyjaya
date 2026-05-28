@@ -1,0 +1,1782 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jaya Upadhyay | People. Culture. Workplaces. Stories.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #F5EFE6;
+    --warm-white: #FAF7F2;
+    --beige: #E8DCCB;
+    --sand: #D4C4A8;
+    --mauve: #B5909A;
+    --mauve-dark: #8B6470;
+    --mauve-deep: #6B4A55;
+    --chocolate: #4A2E35;
+    --chocolate-dark: #2E1B20;
+    --brown-mid: #7A4F3A;
+    --terracotta: #C07B5A;
+    --gold: #C9A96E;
+    --gold-light: #E8C98A;
+    --text-primary: #2E1B20;
+    --text-secondary: #5A3D44;
+    --text-muted: #8B7066;
+    --border: #D4C4A8;
+    --card-bg: rgba(250, 247, 242, 0.85);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--warm-white);
+    color: var(--text-primary);
+    overflow-x: hidden;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 1000;
+    padding: 1.2rem 4rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(250, 247, 242, 0.92);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .nav-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: var(--chocolate);
+    letter-spacing: 0.02em;
+    text-decoration: none;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 2.5rem;
+    list-style: none;
+  }
+
+  .nav-links a {
+    font-size: 0.82rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+    text-decoration: none;
+    transition: color 0.3s;
+  }
+
+  .nav-links a:hover { color: var(--mauve-dark); }
+
+  .nav-cta {
+    background: var(--chocolate);
+    color: var(--cream) !important;
+    padding: 0.6rem 1.4rem;
+    border-radius: 2px;
+    transition: background 0.3s !important;
+  }
+
+  .nav-cta:hover { background: var(--mauve-deep) !important; color: var(--cream) !important; }
+
+  /* HERO */
+  #hero {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding-top: 80px;
+    background: var(--cream);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-bg-pattern {
+    position: absolute;
+    top: 0; right: 0; bottom: 0; left: 0;
+    background-image: radial-gradient(circle at 20% 80%, rgba(181, 144, 154, 0.08) 0%, transparent 50%),
+                      radial-gradient(circle at 80% 20%, rgba(201, 169, 110, 0.08) 0%, transparent 50%);
+    pointer-events: none;
+  }
+
+  .hero-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 6rem 4rem 6rem 6rem;
+    position: relative;
+    z-index: 2;
+  }
+
+  .hero-eyebrow {
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--mauve-dark);
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+  }
+
+  .hero-eyebrow::before {
+    content: '';
+    width: 2.5rem;
+    height: 1px;
+    background: var(--mauve-dark);
+    display: block;
+  }
+
+  .hero-headline {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(3rem, 5vw, 5.5rem);
+    font-weight: 600;
+    line-height: 1.05;
+    color: var(--chocolate-dark);
+    margin-bottom: 1.8rem;
+    letter-spacing: -0.01em;
+  }
+
+  .hero-headline em {
+    font-style: italic;
+    color: var(--mauve-dark);
+  }
+
+  .hero-sub {
+    font-size: 1.05rem;
+    font-weight: 400;
+    line-height: 1.75;
+    color: var(--text-secondary);
+    max-width: 440px;
+    margin-bottom: 3rem;
+  }
+
+  .hero-buttons {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .btn-primary {
+    background: var(--chocolate);
+    color: var(--cream);
+    padding: 0.9rem 2rem;
+    font-size: 0.82rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    border: none;
+    border-radius: 2px;
+    text-decoration: none;
+    transition: all 0.3s;
+    cursor: pointer;
+    display: inline-block;
+  }
+
+  .btn-primary:hover {
+    background: var(--mauve-deep);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(74, 46, 53, 0.25);
+  }
+
+  .btn-outline {
+    background: transparent;
+    color: var(--chocolate);
+    padding: 0.9rem 2rem;
+    font-size: 0.82rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    border: 1.5px solid var(--chocolate);
+    border-radius: 2px;
+    text-decoration: none;
+    transition: all 0.3s;
+    cursor: pointer;
+    display: inline-block;
+  }
+
+  .btn-outline:hover {
+    background: var(--chocolate);
+    color: var(--cream);
+    transform: translateY(-2px);
+  }
+
+  .btn-ghost {
+    background: transparent;
+    color: var(--mauve-dark);
+    padding: 0.9rem 2rem;
+    font-size: 0.82rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    border: 1.5px solid var(--mauve);
+    border-radius: 2px;
+    text-decoration: none;
+    transition: all 0.3s;
+    cursor: pointer;
+    display: inline-block;
+  }
+
+  .btn-ghost:hover {
+    background: var(--mauve);
+    color: white;
+    transform: translateY(-2px);
+  }
+
+  .hero-image-col {
+    position: relative;
+    display: flex;
+    align-items: stretch;
+  }
+
+  .hero-img-wrapper {
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    filter: sepia(8%) contrast(1.05) brightness(0.97);
+  }
+
+  .hero-img-overlay {
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 40%;
+    background: linear-gradient(to top, rgba(46, 27, 32, 0.5), transparent);
+  }
+
+  .hero-stat-bar {
+    position: absolute;
+    bottom: 2.5rem;
+    left: 2rem;
+    right: 2rem;
+    display: flex;
+    gap: 2rem;
+  }
+
+  .hero-stat {
+    background: rgba(250, 247, 242, 0.92);
+    backdrop-filter: blur(12px);
+    padding: 1rem 1.4rem;
+    border-radius: 3px;
+    border: 1px solid rgba(212, 196, 168, 0.5);
+  }
+
+  .hero-stat-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--chocolate);
+    display: block;
+    line-height: 1;
+  }
+
+  .hero-stat-label {
+    font-size: 0.7rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin-top: 0.3rem;
+    display: block;
+  }
+
+  /* SECTION BASICS */
+  section { padding: 7rem 6rem; }
+
+  .section-label {
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--mauve-dark);
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+  }
+
+  .section-label::before {
+    content: '';
+    width: 2rem;
+    height: 1px;
+    background: var(--mauve-dark);
+    display: block;
+  }
+
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.2rem, 3.5vw, 3.8rem);
+    font-weight: 600;
+    color: var(--chocolate-dark);
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+  }
+
+  .section-title em {
+    font-style: italic;
+    color: var(--mauve-dark);
+  }
+
+  .section-lead {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: var(--text-secondary);
+    max-width: 620px;
+  }
+
+  /* ABOUT */
+  #about {
+    background: var(--chocolate-dark);
+    padding: 7rem 6rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6rem;
+    align-items: center;
+  }
+
+  #about .section-label { color: var(--gold); }
+  #about .section-label::before { background: var(--gold); }
+  #about .section-title { color: var(--cream); }
+  #about .section-title em { color: var(--mauve); }
+
+  .about-text p {
+    font-size: 1rem;
+    line-height: 1.9;
+    color: rgba(245, 239, 230, 0.8);
+    margin-bottom: 1.5rem;
+  }
+
+  .about-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 2rem;
+  }
+
+  .about-tag {
+    font-size: 0.72rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 0.4rem 0.9rem;
+    border: 1px solid rgba(181, 144, 154, 0.4);
+    color: var(--mauve);
+    border-radius: 1px;
+  }
+
+  .about-img-col {
+    position: relative;
+  }
+
+  .about-img-stack {
+    position: relative;
+    height: 550px;
+  }
+
+  .about-img-main {
+    position: absolute;
+    top: 0; right: 0;
+    width: 80%;
+    height: 480px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 2px;
+    filter: sepia(10%) contrast(1.02);
+  }
+
+  .about-img-accent {
+    position: absolute;
+    bottom: 0; left: 0;
+    width: 55%;
+    height: 300px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 2px;
+    border: 4px solid var(--chocolate-dark);
+    filter: sepia(10%);
+  }
+
+  .about-quote {
+    position: absolute;
+    top: 50%;
+    left: -20px;
+    transform: translateY(-50%);
+    background: var(--mauve-deep);
+    color: white;
+    padding: 1.5rem;
+    width: 200px;
+    border-radius: 2px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1rem;
+    font-style: italic;
+    line-height: 1.5;
+    box-shadow: 0 16px 40px rgba(0,0,0,0.3);
+    z-index: 10;
+  }
+
+  /* EXPERIENCE */
+  #experience {
+    background: var(--cream);
+  }
+
+  .exp-header {
+    margin-bottom: 5rem;
+  }
+
+  .timeline {
+    position: relative;
+    padding-left: 3rem;
+  }
+
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 1.5px;
+    background: linear-gradient(to bottom, var(--mauve), var(--sand), var(--mauve));
+  }
+
+  .timeline-item {
+    position: relative;
+    margin-bottom: 4rem;
+    padding-left: 2rem;
+  }
+
+  .timeline-dot {
+    position: absolute;
+    left: -3rem;
+    top: 0.3rem;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--mauve-dark);
+    border: 3px solid var(--cream);
+    box-shadow: 0 0 0 1.5px var(--mauve-dark);
+  }
+
+  .timeline-meta {
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--mauve-dark);
+    margin-bottom: 0.5rem;
+  }
+
+  .timeline-company {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.9rem;
+    font-weight: 700;
+    color: var(--chocolate-dark);
+    margin-bottom: 0.3rem;
+  }
+
+  .timeline-role {
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--mauve);
+    margin-bottom: 1.5rem;
+  }
+
+  .timeline-responsibilities {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .resp-tag {
+    font-size: 0.78rem;
+    padding: 0.4rem 0.9rem;
+    background: white;
+    border: 1px solid var(--border);
+    color: var(--text-secondary);
+    border-radius: 20px;
+    font-weight: 400;
+    transition: all 0.2s;
+  }
+
+  .resp-tag:hover {
+    background: var(--mauve-deep);
+    color: white;
+    border-color: var(--mauve-deep);
+  }
+
+  .exp-img {
+    display: inline-block;
+    margin-top: 1.5rem;
+    width: 200px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 2px;
+    opacity: 0.85;
+  }
+
+  /* INTEREST AREAS */
+  #interests {
+    background: var(--warm-white);
+  }
+
+  .interests-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1.5rem;
+    margin-top: 4rem;
+  }
+
+  .interest-card {
+    background: white;
+    border: 1.5px solid var(--border);
+    padding: 2rem 1.5rem;
+    border-radius: 3px;
+    text-align: center;
+    transition: all 0.35s;
+    cursor: default;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .interest-card::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(to right, var(--mauve), var(--chocolate));
+    transform: scaleX(0);
+    transition: transform 0.35s;
+    transform-origin: left;
+  }
+
+  .interest-card:hover {
+    border-color: var(--mauve);
+    transform: translateY(-6px);
+    box-shadow: 0 16px 40px rgba(74, 46, 53, 0.1);
+  }
+
+  .interest-card:hover::after { transform: scaleX(1); }
+
+  .interest-icon {
+    font-size: 1.6rem;
+    margin-bottom: 1rem;
+    display: block;
+  }
+
+  .interest-label {
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+    line-height: 1.4;
+  }
+
+  /* ASPIRATIONS */
+  #aspirations {
+    background: var(--mauve-deep);
+    padding: 7rem 6rem;
+  }
+
+  #aspirations .section-label { color: var(--gold-light); }
+  #aspirations .section-label::before { background: var(--gold-light); }
+  #aspirations .section-title { color: var(--cream); }
+  #aspirations .section-title em { color: var(--gold-light); }
+
+  .aspirations-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    margin-top: 4rem;
+  }
+
+  .aspiration-card {
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.12);
+    padding: 2rem 1.5rem;
+    border-radius: 3px;
+    backdrop-filter: blur(10px);
+    transition: all 0.3s;
+  }
+
+  .aspiration-card:hover {
+    background: rgba(255,255,255,0.12);
+    transform: translateY(-4px);
+  }
+
+  .aspiration-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.5rem;
+    font-weight: 300;
+    color: rgba(255,255,255,0.2);
+    line-height: 1;
+    margin-bottom: 0.8rem;
+  }
+
+  .aspiration-title {
+    font-size: 0.82rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--gold-light);
+    margin-bottom: 0.7rem;
+  }
+
+  .aspiration-desc {
+    font-size: 0.88rem;
+    line-height: 1.65;
+    color: rgba(245, 239, 230, 0.7);
+  }
+
+  /* BLOGS */
+  #blogs {
+    background: var(--cream);
+  }
+
+  .blogs-intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: end;
+    margin-bottom: 4rem;
+  }
+
+  .blog-filter {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    padding-bottom: 0.5rem;
+  }
+
+  .filter-btn {
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 0.5rem 1.2rem;
+    border: 1px solid var(--border);
+    background: transparent;
+    color: var(--text-secondary);
+    cursor: pointer;
+    border-radius: 1px;
+    transition: all 0.2s;
+  }
+
+  .filter-btn.active, .filter-btn:hover {
+    background: var(--chocolate);
+    color: var(--cream);
+    border-color: var(--chocolate);
+  }
+
+  .blogs-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+
+  .blog-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    overflow: hidden;
+    transition: all 0.35s;
+  }
+
+  .blog-card:hover {
+    box-shadow: 0 20px 50px rgba(74, 46, 53, 0.12);
+    transform: translateY(-6px);
+  }
+
+  .blog-card-img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    object-position: center top;
+    filter: sepia(8%) contrast(1.05);
+    transition: transform 0.5s;
+  }
+
+  .blog-card:hover .blog-card-img { transform: scale(1.04); }
+
+  .blog-card-img-wrapper { overflow: hidden; }
+
+  .blog-card-body {
+    padding: 1.8rem;
+  }
+
+  .blog-category {
+    font-size: 0.66rem;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--mauve-dark);
+    margin-bottom: 0.8rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .blog-category::before {
+    content: '';
+    width: 1.5rem;
+    height: 1.5px;
+    background: var(--mauve-dark);
+    display: block;
+  }
+
+  .blog-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--chocolate-dark);
+    line-height: 1.3;
+    margin-bottom: 0.8rem;
+  }
+
+  .blog-preview {
+    font-size: 0.84rem;
+    line-height: 1.7;
+    color: var(--text-muted);
+    margin-bottom: 1.5rem;
+  }
+
+  .blog-read-more {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--chocolate);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: gap 0.2s;
+  }
+
+  .blog-read-more:hover { gap: 0.9rem; color: var(--mauve-dark); }
+
+  /* EVENTS */
+  #events {
+    background: var(--warm-white);
+  }
+
+  .events-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    margin-top: 4rem;
+  }
+
+  .event-card {
+    background: white;
+    border: 1.5px solid var(--border);
+    padding: 2.5rem;
+    border-radius: 3px;
+    position: relative;
+    transition: all 0.3s;
+    overflow: hidden;
+  }
+
+  .event-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 4px;
+    height: 100%;
+    background: linear-gradient(to bottom, var(--mauve-dark), var(--chocolate));
+  }
+
+  .event-card:hover {
+    box-shadow: 0 16px 40px rgba(74, 46, 53, 0.1);
+    transform: translateX(4px);
+  }
+
+  .event-badge {
+    display: inline-block;
+    font-size: 0.66rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    padding: 0.3rem 0.7rem;
+    background: var(--mauve-deep);
+    color: white;
+    border-radius: 1px;
+    margin-bottom: 1.2rem;
+  }
+
+  .event-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--chocolate-dark);
+    margin-bottom: 0.5rem;
+    line-height: 1.2;
+  }
+
+  .event-org {
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--mauve-dark);
+    margin-bottom: 1rem;
+  }
+
+  .event-desc {
+    font-size: 0.9rem;
+    line-height: 1.75;
+    color: var(--text-secondary);
+  }
+
+  .event-img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 2px;
+    margin-top: 1.5rem;
+    opacity: 0.9;
+  }
+
+  /* LEARNINGS */
+  #learnings {
+    background: var(--chocolate-dark);
+    padding: 7rem 6rem;
+  }
+
+  #learnings .section-label { color: var(--gold); }
+  #learnings .section-label::before { background: var(--gold); }
+  #learnings .section-title { color: var(--cream); }
+  #learnings .section-title em { color: var(--mauve); }
+
+  .learnings-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    margin-top: 4rem;
+  }
+
+  .learning-item {
+    border-top: 1.5px solid rgba(181, 144, 154, 0.3);
+    padding-top: 1.5rem;
+  }
+
+  .learning-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3rem;
+    font-weight: 300;
+    color: rgba(201, 169, 110, 0.25);
+    line-height: 1;
+    margin-bottom: 0.8rem;
+  }
+
+  .learning-title {
+    font-size: 0.82rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--gold-light);
+    margin-bottom: 0.6rem;
+  }
+
+  .learning-desc {
+    font-size: 0.88rem;
+    line-height: 1.7;
+    color: rgba(245, 239, 230, 0.65);
+  }
+
+  /* TESTIMONIALS */
+  #testimonials {
+    background: var(--cream);
+    padding: 7rem 6rem;
+  }
+
+  .testimonials-carousel {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-top: 4rem;
+  }
+
+  .testimonial-card {
+    background: white;
+    border: 1px solid var(--border);
+    padding: 2.5rem;
+    border-radius: 3px;
+    position: relative;
+    transition: all 0.3s;
+  }
+
+  .testimonial-card:hover {
+    box-shadow: 0 16px 40px rgba(74, 46, 53, 0.1);
+    transform: translateY(-4px);
+  }
+
+  .quote-mark {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 5rem;
+    font-weight: 700;
+    color: var(--mauve);
+    opacity: 0.2;
+    line-height: 0.7;
+    margin-bottom: 1.2rem;
+    display: block;
+  }
+
+  .testimonial-text {
+    font-size: 0.92rem;
+    line-height: 1.8;
+    color: var(--text-secondary);
+    font-style: italic;
+    margin-bottom: 2rem;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.05rem;
+  }
+
+  .testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    border-top: 1px solid var(--border);
+    padding-top: 1.2rem;
+  }
+
+  .testimonial-avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--mauve);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: white;
+    flex-shrink: 0;
+    overflow: hidden;
+  }
+
+  .testimonial-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .testimonial-name {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--chocolate-dark);
+  }
+
+  .testimonial-role {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    margin-top: 0.2rem;
+  }
+
+  /* CONTACT */
+  #contact {
+    background: var(--chocolate-dark);
+    padding: 8rem 6rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  #contact::before {
+    content: '';
+    position: absolute;
+    top: -40%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 800px;
+    height: 800px;
+    background: radial-gradient(circle, rgba(181, 144, 154, 0.08) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  #contact .section-label { color: var(--gold); justify-content: center; }
+  #contact .section-label::before { display: none; }
+  #contact .section-title { color: var(--cream); text-align: center; }
+  #contact .section-title em { color: var(--mauve); }
+
+  .contact-email {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.5rem;
+    color: var(--sand);
+    margin: 2rem 0 3rem;
+    font-weight: 400;
+  }
+
+  .contact-email a {
+    color: var(--gold-light);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(201, 169, 110, 0.3);
+    transition: border-color 0.2s;
+  }
+
+  .contact-email a:hover { border-color: var(--gold-light); }
+
+  .contact-buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 4rem;
+  }
+
+  .contact-btn {
+    background: var(--mauve-deep);
+    color: white;
+    padding: 1rem 2.2rem;
+    font-size: 0.82rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    border: none;
+    border-radius: 2px;
+    text-decoration: none;
+    transition: all 0.3s;
+    cursor: pointer;
+  }
+
+  .contact-btn:hover {
+    background: var(--mauve-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+  }
+
+  .contact-btn.outline {
+    background: transparent;
+    border: 1.5px solid rgba(181, 144, 154, 0.5);
+    color: var(--mauve);
+  }
+
+  .contact-btn.outline:hover {
+    background: var(--mauve);
+    color: white;
+    border-color: var(--mauve);
+  }
+
+  /* FOOTER */
+  footer {
+    background: #1A0F12;
+    padding: 3rem 6rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid rgba(74, 46, 53, 0.5);
+  }
+
+  .footer-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--sand);
+  }
+
+  .footer-copy {
+    font-size: 0.75rem;
+    color: rgba(212, 196, 168, 0.4);
+    letter-spacing: 0.05em;
+  }
+
+  .footer-links {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+  }
+
+  .footer-links a {
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: rgba(212, 196, 168, 0.5);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  .footer-links a:hover { color: var(--mauve); }
+
+  /* DIVIDER */
+  .section-divider {
+    width: 3rem;
+    height: 2px;
+    background: linear-gradient(to right, var(--mauve-dark), var(--gold));
+    margin: 1.5rem 0 3rem;
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 1100px) {
+    section { padding: 5rem 3rem; }
+    nav { padding: 1rem 2rem; }
+    #hero { grid-template-columns: 1fr; min-height: auto; }
+    .hero-content { padding: 7rem 3rem 3rem; }
+    .hero-image-col { height: 55vw; min-height: 300px; }
+    #about { grid-template-columns: 1fr; gap: 3rem; padding: 5rem 3rem; }
+    .about-img-stack { height: 350px; }
+    .interests-grid { grid-template-columns: repeat(2, 1fr); }
+    .aspirations-grid { grid-template-columns: repeat(2, 1fr); padding: 0; }
+    #aspirations { padding: 5rem 3rem; }
+    .blogs-grid { grid-template-columns: 1fr 1fr; }
+    .blogs-intro { grid-template-columns: 1fr; gap: 1.5rem; }
+    .blog-filter { justify-content: flex-start; }
+    .events-grid { grid-template-columns: 1fr; }
+    .learnings-grid { grid-template-columns: repeat(2, 1fr); padding: 0; }
+    #learnings { padding: 5rem 3rem; }
+    .testimonials-carousel { grid-template-columns: 1fr; }
+    #testimonials { padding: 5rem 3rem; }
+    #contact { padding: 5rem 3rem; }
+    footer { flex-direction: column; gap: 1.5rem; text-align: center; padding: 2.5rem 2rem; }
+    .nav-links { display: none; }
+  }
+
+  @media (max-width: 700px) {
+    nav { padding: 1rem 1.5rem; }
+    section { padding: 4rem 1.5rem; }
+    #hero { padding-top: 70px; }
+    .hero-content { padding: 4rem 1.5rem 2rem; }
+    .hero-headline { font-size: 2.5rem; }
+    .blogs-grid { grid-template-columns: 1fr; }
+    .interests-grid { grid-template-columns: repeat(2, 1fr); }
+    .aspirations-grid { grid-template-columns: 1fr; }
+    .learnings-grid { grid-template-columns: 1fr 1fr; }
+    #aspirations, #learnings, #contact { padding: 4rem 1.5rem; }
+    #about { padding: 4rem 1.5rem; }
+    footer { padding: 2rem 1.5rem; }
+    .hero-stat-bar { display: none; }
+  }
+
+  /* ANIMATION */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .fade-up {
+    animation: fadeUp 0.8s ease forwards;
+  }
+
+  .fade-up-delay-1 { animation-delay: 0.1s; opacity: 0; animation-fill-mode: forwards; }
+  .fade-up-delay-2 { animation-delay: 0.2s; opacity: 0; animation-fill-mode: forwards; }
+  .fade-up-delay-3 { animation-delay: 0.35s; opacity: 0; animation-fill-mode: forwards; }
+  .fade-up-delay-4 { animation-delay: 0.5s; opacity: 0; animation-fill-mode: forwards; }
+
+  /* Scroll animations */
+  .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#hero" class="nav-logo">Jaya Upadhyay</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#blogs">Insights</a></li>
+    <li><a href="#events">Community</a></li>
+    <li><a href="#testimonials">Voices</a></li>
+    <li><a href="#contact" class="nav-cta">Connect</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg-pattern"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow fade-up fade-up-delay-1">HR Professional &amp; People Advocate</div>
+    <h1 class="hero-headline fade-up fade-up-delay-2">People.<br><em>Culture.</em><br>Workplaces.<br>Stories.</h1>
+    <p class="hero-sub fade-up fade-up-delay-3">HR professional focused on employee experience, people operations, workplace culture and modern organizational thinking. Building environments where people genuinely thrive.</p>
+    <div class="hero-buttons fade-up fade-up-delay-4">
+      <a href="#experience" class="btn-primary">View Journey</a>
+      <a href="https://www.linkedin.com/in/jaya-upadhyay2000" target="_blank" class="btn-outline">LinkedIn</a>
+      <a href="#contact" class="btn-ghost">Let's Connect</a>
+    </div>
+  </div>
+  <div class="hero-image-col">
+    <div class="hero-img-wrapper">
+      <img src="/mnt/user-data/uploads/IMG_7646.jpeg" alt="Jaya Upadhyay - HR Professional">
+      <div class="hero-img-overlay"></div>
+      <div class="hero-stat-bar">
+        <div class="hero-stat">
+          <span class="hero-stat-num">3+</span>
+          <span class="hero-stat-label">Years in HR</span>
+        </div>
+        <div class="hero-stat">
+          <span class="hero-stat-num">3</span>
+          <span class="hero-stat-label">Organizations</span>
+        </div>
+        <div class="hero-stat">
+          <span class="hero-stat-num">10+</span>
+          <span class="hero-stat-label">Recommendations</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-text reveal">
+    <div class="section-label">Who I Am</div>
+    <h2 class="section-title">People-first.<br><em>Strategy-minded.</em></h2>
+    <div class="section-divider" style="background: linear-gradient(to right, var(--mauve), var(--gold));"></div>
+    <p>My journey in HR began in the world of talent acquisition, where I first understood the profound impact of placing the right person in the right environment. That early work taught me that hiring is never just filling a seat. It is the first chapter of someone's professional story, and how that chapter is written shapes everything that follows.</p>
+    <p>Over time, my practice expanded beyond recruitment into the broader landscape of people operations. From onboarding design to employee engagement, from culture-building to HR operations and stakeholder management, I have come to believe that the best HR work is invisible to those it serves. People simply feel engaged, valued and purposeful, without quite knowing why.</p>
+    <p>I work across both core HR functions and strategic people initiatives, with hands-on experience in HRMS platforms including Keka, GreytHR and Zoho. What drives me is the intersection of human behavior and organizational design. I want to build workplaces that people actually want to come back to.</p>
+    <div class="about-tags">
+      <span class="about-tag">Employee Experience</span>
+      <span class="about-tag">People Operations</span>
+      <span class="about-tag">Onboarding Design</span>
+      <span class="about-tag">Stakeholder Management</span>
+      <span class="about-tag">Workplace Culture</span>
+      <span class="about-tag">Employer Branding</span>
+      <span class="about-tag">HRBP Aspiring</span>
+      <span class="about-tag">Core HR</span>
+    </div>
+  </div>
+  <div class="about-img-col reveal">
+    <div class="about-img-stack">
+      <img src="/mnt/user-data/uploads/F464E480-D174-4DE3-9B39-AF285A810473.jpeg" alt="Jaya Upadhyay" class="about-img-main">
+      <img src="/mnt/user-data/uploads/IMG_7539.jpeg" alt="Jaya at Frido" class="about-img-accent">
+      <div class="about-quote">"HR is not a department. It's a philosophy about how we treat people at work."</div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="exp-header reveal">
+    <div class="section-label">Career Journey</div>
+    <h2 class="section-title">Where I've <em>Grown</em></h2>
+    <div class="section-divider"></div>
+    <p class="section-lead">A timeline of meaningful work across people operations, HR generalist functions and talent strategy in fast-moving organizations.</p>
+  </div>
+
+  <div class="timeline">
+
+    <div class="timeline-item reveal">
+      <div class="timeline-dot"></div>
+      <div class="timeline-meta">January 2026 - Present</div>
+      <div class="timeline-company">Frido</div>
+      <div class="timeline-role">Human Resources</div>
+      <div class="timeline-responsibilities">
+        <span class="resp-tag">Onboarding &amp; Orientation</span>
+        <span class="resp-tag">Employer Branding</span>
+        <span class="resp-tag">Cross-functional Collaboration</span>
+        <span class="resp-tag">Induction Sessions</span>
+        <span class="resp-tag">Employee Engagement</span>
+        <span class="resp-tag">Culture-Building</span>
+        <span class="resp-tag">People Operations</span>
+        <span class="resp-tag">Positive Workplace Experience</span>
+      </div>
+      <img src="/mnt/user-data/uploads/IMG_6062.jpeg" alt="Jaya at Frido" class="exp-img">
+    </div>
+
+    <div class="timeline-item reveal">
+      <div class="timeline-dot"></div>
+      <div class="timeline-meta">February 2025 - April 2025</div>
+      <div class="timeline-company">Scrobits Technologies</div>
+      <div class="timeline-role">Senior Executive, HR Generalist</div>
+      <div class="timeline-responsibilities">
+        <span class="resp-tag">Onboarding &amp; Offboarding</span>
+        <span class="resp-tag">Employee Engagement</span>
+        <span class="resp-tag">Retention Strategies</span>
+        <span class="resp-tag">Hybrid Work Implementation</span>
+        <span class="resp-tag">HRMS - GreytHR</span>
+        <span class="resp-tag">Learning &amp; Development</span>
+        <span class="resp-tag">HR Screening</span>
+        <span class="resp-tag">Stakeholder Coordination</span>
+      </div>
+    </div>
+
+    <div class="timeline-item reveal">
+      <div class="timeline-dot"></div>
+      <div class="timeline-meta">January 2022 - May 2023</div>
+      <div class="timeline-company">iLink Digital</div>
+      <div class="timeline-role">Associate HR &amp; People Operations</div>
+      <div class="timeline-responsibilities">
+        <span class="resp-tag">Full-Cycle Recruitment</span>
+        <span class="resp-tag">Technical Hiring</span>
+        <span class="resp-tag">Stakeholder Management</span>
+        <span class="resp-tag">ATS Handling</span>
+        <span class="resp-tag">Boolean Sourcing</span>
+        <span class="resp-tag">Candidate Experience</span>
+        <span class="resp-tag">Recruitment Analytics</span>
+        <span class="resp-tag">Core HR Functions</span>
+        <span class="resp-tag">Employee Relations</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- INTERESTS -->
+<section id="interests">
+  <div class="reveal">
+    <div class="section-label">Areas of Focus</div>
+    <h2 class="section-title">What I <em>Care About</em></h2>
+    <div class="section-divider"></div>
+  </div>
+  <div class="interests-grid">
+    <div class="interest-card reveal">
+      <span class="interest-icon">🧩</span>
+      <div class="interest-label">People Operations</div>
+    </div>
+    <div class="interest-card reveal">
+      <span class="interest-icon">🌱</span>
+      <div class="interest-label">Workplace Culture</div>
+    </div>
+    <div class="interest-card reveal">
+      <span class="interest-icon">✨</span>
+      <div class="interest-label">Employee Experience</div>
+    </div>
+    <div class="interest-card reveal">
+      <span class="interest-icon">📈</span>
+      <div class="interest-label">Organizational Growth</div>
+    </div>
+    <div class="interest-card reveal">
+      <span class="interest-icon">🗺</span>
+      <div class="interest-label">HR Strategy</div>
+    </div>
+    <div class="interest-card reveal">
+      <span class="interest-icon">🎙</span>
+      <div class="interest-label">Leadership Communication</div>
+    </div>
+    <div class="interest-card reveal">
+      <span class="interest-icon">🤝</span>
+      <div class="interest-label">Stakeholder Management</div>
+    </div>
+    <div class="interest-card reveal">
+      <span class="interest-icon">📚</span>
+      <div class="interest-label">Learning &amp; Development</div>
+    </div>
+    <div class="interest-card reveal">
+      <span class="interest-icon">🏷</span>
+      <div class="interest-label">Employer Branding</div>
+    </div>
+    <div class="interest-card reveal">
+      <span class="interest-icon">🏢</span>
+      <div class="interest-label">Modern Workplaces</div>
+    </div>
+  </div>
+</section>
+
+<!-- ASPIRATIONS -->
+<section id="aspirations">
+  <div class="reveal">
+    <div class="section-label">Looking Ahead</div>
+    <h2 class="section-title">Where I'm <em>Headed</em></h2>
+    <div class="section-divider" style="background: linear-gradient(to right, var(--mauve), var(--gold-light));"></div>
+    <p class="section-lead" style="color: rgba(245,239,230,0.7);">I aspire to move beyond transactional HR into strategic people partnership. My vision is to sit at the table where business decisions are made, contributing a deep understanding of the human dimension of every organizational choice.</p>
+  </div>
+  <div class="aspirations-grid">
+    <div class="aspiration-card reveal">
+      <div class="aspiration-num">01</div>
+      <div class="aspiration-title">HR Business Partnering</div>
+      <div class="aspiration-desc">Working alongside business leaders to align people strategy with organizational goals, becoming a trusted advisor on workforce decisions.</div>
+    </div>
+    <div class="aspiration-card reveal">
+      <div class="aspiration-num">02</div>
+      <div class="aspiration-title">Employee Experience Design</div>
+      <div class="aspiration-desc">Crafting every touchpoint of the employee journey from onboarding through growth to departure, so each chapter of the story feels intentional and human.</div>
+    </div>
+    <div class="aspiration-card reveal">
+      <div class="aspiration-num">03</div>
+      <div class="aspiration-title">Organizational Culture</div>
+      <div class="aspiration-desc">Building cultures that outlast policies and perks, cultures embedded in daily behavior, leadership practice and authentic organizational values.</div>
+    </div>
+    <div class="aspiration-card reveal">
+      <div class="aspiration-num">04</div>
+      <div class="aspiration-title">People Strategy</div>
+      <div class="aspiration-desc">Owning a seat at the strategy table where talent, capability and culture are core inputs to business planning, not afterthoughts.</div>
+    </div>
+    <div class="aspiration-card reveal">
+      <div class="aspiration-num">05</div>
+      <div class="aspiration-title">Modern Workplace Transformation</div>
+      <div class="aspiration-desc">Reimagining how organizations operate in a hybrid, human-centered era where work is designed around life, not in conflict with it.</div>
+    </div>
+    <div class="aspiration-card reveal">
+      <div class="aspiration-num">06</div>
+      <div class="aspiration-title">Business-Aligned HR</div>
+      <div class="aspiration-desc">Connecting people metrics to business outcomes, demonstrating that investment in human capital drives measurable organizational performance.</div>
+    </div>
+    <div class="aspiration-card reveal">
+      <div class="aspiration-num">07</div>
+      <div class="aspiration-title">Meaningful Employee Journeys</div>
+      <div class="aspiration-desc">Creating conditions where people do their best work, grow continuously and leave having contributed something they are genuinely proud of.</div>
+    </div>
+    <div class="aspiration-card reveal">
+      <div class="aspiration-num">08</div>
+      <div class="aspiration-title">HRBP in Retail Ecosystem</div>
+      <div class="aspiration-desc">Keenly focused on People &amp; Culture roles within the retail environment, partnering with business teams to build engaged, customer-centric workforces.</div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOGS -->
+<section id="blogs">
+  <div class="blogs-intro reveal">
+    <div>
+      <div class="section-label">Corporate Insights</div>
+      <h2 class="section-title">Thoughts on <em>People &amp; Work</em></h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="blog-filter">
+      <button class="filter-btn active">All</button>
+      <button class="filter-btn">Culture</button>
+      <button class="filter-btn">HR Strategy</button>
+      <button class="filter-btn">Branding</button>
+    </div>
+  </div>
+
+  <div class="blogs-grid">
+
+    <!-- Blog 1 -->
+    <div class="blog-card reveal">
+      <div class="blog-card-img-wrapper">
+        <img src="/mnt/user-data/uploads/IMG_7539.jpeg" alt="Employer Branding at Frido" class="blog-card-img">
+      </div>
+      <div class="blog-card-body">
+        <div class="blog-category">Employer Branding</div>
+        <div class="blog-title">Why Employer Branding Is The Most Underrated HR Function</div>
+        <div class="blog-preview">At Frido, every product on the shelf tells a story about work. That got me thinking about how organizations tell their own stories to the people who might one day join them. Employer branding is not marketing. It is the authentic articulation of what it actually feels like to work here. When done well, it attracts people who belong and gently redirects those who don't. Most companies still treat it as a social media checkbox. The organizations growing fastest in talent density treat it as a strategic priority, because the best candidates choose with their gut, and your brand is what shapes that feeling before the first conversation ever happens.</div>
+        <a href="#blogs" class="blog-read-more">Read More &rarr;</a>
+      </div>
+    </div>
+
+    <!-- Blog 2 -->
+    <div class="blog-card reveal">
+      <div class="blog-card-img-wrapper">
+        <img src="/mnt/user-data/uploads/IMG_7646.jpeg" alt="Personal Branding" class="blog-card-img">
+      </div>
+      <div class="blog-card-body">
+        <div class="blog-category">Personal Branding</div>
+        <div class="blog-title">What HR Professionals Can Learn From Personal Branding</div>
+        <div class="blog-preview">There is a version of your professional story that only you can tell. I learned this sitting by a high-rise window with my laptop open, watching a city full of people going to work every day. Each of them carries skills, experiences and perspectives that are entirely their own, yet most of them never find language for it. In HR, we help others articulate their value constantly. But we rarely turn that same thoughtfulness inward. Your personal brand is not a LinkedIn headline. It is the reputation you build through consistent, values-driven action over time. The question is not what you do. It is what your presence makes possible for the people around you.</div>
+        <a href="#blogs" class="blog-read-more">Read More &rarr;</a>
+      </div>
+    </div>
+
+    <!-- Blog 3 -->
+    <div class="blog-card reveal">
+      <div class="blog-card-img-wrapper">
+        <img src="/mnt/user-data/uploads/IMG_6070.jpeg" alt="People Operations" class="blog-card-img">
+      </div>
+      <div class="blog-card-body">
+        <div class="blog-category">People Operations</div>
+        <div class="blog-title">What High-Growth Startups Often Miss In People Operations</div>
+        <div class="blog-preview">Speed is the startup religion. Ship fast, hire faster, figure out the rest later. I have seen this pattern up close, and while the energy is extraordinary, the cost is often invisible until it is not. The people operations layer that most early-stage companies delay thinking about is also the layer that either holds teams together through chaos or quietly unravels them. Structured onboarding, clear role expectations, feedback rhythms, recognition practices and exit frameworks are not bureaucracy. They are the scaffolding that lets people do their best work without spending emotional energy on uncertainty. The startups that scale well are the ones that build people infrastructure before they desperately need it.</div>
+        <a href="#blogs" class="blog-read-more">Read More &rarr;</a>
+      </div>
+    </div>
+
+    <!-- Blog 4 -->
+    <div class="blog-card reveal">
+      <div class="blog-card-img-wrapper">
+        <img src="/mnt/user-data/uploads/F464E480-D174-4DE3-9B39-AF285A810473.jpeg" alt="Modern HR" class="blog-card-img">
+      </div>
+      <div class="blog-card-body">
+        <div class="blog-category">HR Strategy</div>
+        <div class="blog-title">Why Modern HR Is So Much More Than Hiring</div>
+        <div class="blog-preview">The most common misunderstanding about HR is that it begins and ends with a job offer. I started in talent acquisition and that early experience gave me a deep respect for the art of matching people to opportunities. But it also showed me how narrow that frame is. Hiring is a door. What happens beyond it determines everything. Modern HR practitioners are culture architects, experience designers, conflict navigators, change facilitators and strategic partners all at once. The organizations that understand this build HR functions with depth and breadth, not just a recruitment pipeline and a payroll system. People deserve more thoughtful stewardship than that.</div>
+        <a href="#blogs" class="blog-read-more">Read More &rarr;</a>
+      </div>
+    </div>
+
+    <!-- Blog 5 -->
+    <div class="blog-card reveal">
+      <div class="blog-card-img-wrapper">
+        <img src="/mnt/user-data/uploads/IMG_3730.jpeg" alt="Onboarding" class="blog-card-img">
+      </div>
+      <div class="blog-card-body">
+        <div class="blog-category">Employee Experience</div>
+        <div class="blog-title">The Real Impact Of A Structured Onboarding Experience</div>
+        <div class="blog-preview">The first ninety days at any organization are disproportionately defining. Research consistently shows that employees who experience structured onboarding are significantly more likely to stay, contribute faster and report higher satisfaction. Yet the majority of companies still treat onboarding as a paperwork exercise followed by a laptop handover. What a person experiences in their first weeks tells them everything about how the organization actually values its people, regardless of what the careers page said. A thoughtful induction communicates belonging before competence is even demonstrated. It says: we were expecting you. We prepared for you. You matter here before you've done anything impressive.</div>
+        <a href="#blogs" class="blog-read-more">Read More &rarr;</a>
+      </div>
+    </div>
+
+    <!-- Blog 6 -->
+    <div class="blog-card reveal">
+      <div class="blog-card-img-wrapper">
+        <img src="/mnt/user-data/uploads/5d51d3eb-be28-4e22-ab2f-eaf1d7c9910a.jpeg" alt="Culture Beyond Policies" class="blog-card-img">
+      </div>
+      <div class="blog-card-body">
+        <div class="blog-category">Workplace Culture</div>
+        <div class="blog-title">Building Workplace Culture Beyond Policies</div>
+        <div class="blog-preview">Culture is not a values poster in the corridor. It is what happens in the meeting when the senior leader steps out. It is whether someone feels safe raising a concern without calculating the consequences. It is how mistakes are handled, how credit is shared and how disagreements reach resolution. Policies provide the outer walls of a culture, but they cannot manufacture belonging, psychological safety or genuine respect. Those qualities grow from consistent leadership behavior, from how small moments are handled every single day. Organizations serious about culture invest in building it through practice, not proclamation. The difference shows up in retention, in engagement scores and in the stories people tell when they leave.</div>
+        <a href="#blogs" class="blog-read-more">Read More &rarr;</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- EVENTS -->
+<section id="events">
+  <div class="reveal">
+    <div class="section-label">Speaking &amp; Community</div>
+    <h2 class="section-title">In The <em>Room</em></h2>
+    <div class="section-divider"></div>
+    <p class="section-lead">Engaging with the broader HR and professional community through speaking, hosting and collaborative learning.</p>
+  </div>
+
+  <div class="events-grid">
+
+    <div class="event-card reveal">
+      <div class="event-badge">Co-Host &amp; Volunteer</div>
+      <div class="event-title">"The Shape of Work" HR Leadership Meetup</div>
+      <div class="event-org">TSOW Community &times; SpringVerify, Pune, January 2026</div>
+      <div class="event-desc">Co-hosted and actively volunteered at this senior HR leadership gathering in Pune, facilitating high-impact conversations on POSH compliance, progressive HR best practices and HRMS enablement. The forum brought together experienced practitioners to exchange real-world insights on modern HR operations and build meaningful peer-level connections within the evolving HR ecosystem.</div>
+      <img src="/mnt/user-data/uploads/IMG_3731.jpeg" alt="TSOW HR Meetup" class="event-img">
+    </div>
+
+    <div class="event-card reveal">
+      <div class="event-badge">Guest Speaker</div>
+      <div class="event-title">AWS Women in Tech "Empower Her"</div>
+      <div class="event-org">AWS User Group Pune, 2025</div>
+      <div class="event-desc">Invited as a guest speaker to share perspectives on hiring trends, women in technology and the evolving skill landscape of modern workplaces. Engaged with industry professionals and emerging talent on the importance of inclusive growth, interview strategy and what organizations are actually looking for in a shifting employment market. Contributed to conversations about how women can navigate and reshape the tech industry from within.</div>
+    </div>
+
+    <div class="event-card reveal">
+      <div class="event-badge">Summit Participant</div>
+      <div class="event-title">NHRD Summit 2022</div>
+      <div class="event-org">National HRD Network, 2022</div>
+      <div class="event-desc">Attended this national summit focused on sustainability, organizational development and learning and training initiatives. The experience deepened my understanding of how large-scale people functions approach workforce planning, capability building and the evolving expectations of organizations operating in complex environments. A formative event in developing a more systemic view of HR's role in organizational health.</div>
+    </div>
+
+    <div class="event-card reveal">
+      <div class="event-badge">Volunteer</div>
+      <div class="event-title">Madhya Pradesh Startup Conclave</div>
+      <div class="event-org">Startup Ecosystem, Madhya Pradesh</div>
+      <div class="event-desc">Participated and volunteered at this regional startup and entrepreneurship conclave, supporting an ecosystem of founders, mentors and early-stage ventures. This experience gave me a direct view into how early-stage organizations approach people challenges, and reinforced my conviction that building strong people foundations from the earliest stage of a company is not optional. It is the difference between sustainable growth and chaotic scaling.</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- LEARNINGS -->
+<section id="learnings">
+  <div class="reveal">
+    <div class="section-label">Reflections</div>
+    <h2 class="section-title">What Work Has <em>Taught Me</em></h2>
+    <div class="section-divider" style="background: linear-gradient(to right, var(--mauve), var(--gold-light));"></div>
+  </div>
+
+  <div class="learnings-grid">
+    <div class="learning-item reveal">
+      <div class="learning-num">01</div>
+      <div class="learning-title">Employee Experience Is Everything</div>
+      <div class="learning-desc">Every operational decision in HR has an experiential outcome for someone. Leading with that awareness changes how you design every process, every communication and every intervention.</div>
+    </div>
+    <div class="learning-item reveal">
+      <div class="learning-num">02</div>
+      <div class="learning-title">People-First Is Not Soft Thinking</div>
+      <div class="learning-desc">Prioritizing people is a hard-nosed business strategy. Organizations that genuinely invest in their people consistently outperform those that treat them as interchangeable inputs.</div>
+    </div>
+    <div class="learning-item reveal">
+      <div class="learning-num">03</div>
+      <div class="learning-title">Communication Is The Core Skill</div>
+      <div class="learning-desc">In HR, your technical knowledge opens the door. Your ability to communicate with honesty, empathy and clarity is what keeps it open. Adaptability in communication is the highest-leverage skill in people work.</div>
+    </div>
+    <div class="learning-item reveal">
+      <div class="learning-num">04</div>
+      <div class="learning-title">Strategic Thinking Is Learnable</div>
+      <div class="learning-desc">Strategic HR thinking is not a personality trait you either have or don't. It is a practice of consistently asking "why does this matter to the business?" before solving for the human outcome.</div>
+    </div>
+    <div class="learning-item reveal">
+      <div class="learning-num">05</div>
+      <div class="learning-title">Culture Is Lived, Not Declared</div>
+      <div class="learning-desc">The real culture of an organization lives in its smallest, most ordinary moments. How a manager responds to a mistake. Whether credit is given publicly. What gets celebrated versus tolerated.</div>
+    </div>
+    <div class="learning-item reveal">
+      <div class="learning-num">06</div>
+      <div class="learning-title">Fast Environments Are The Best Teachers</div>
+      <div class="learning-desc">Working in fast-growth, high-pressure organizations has accelerated my learning more than anything else. Chaos teaches you to prioritize ruthlessly and to build resilient systems while standing in the middle of the storm.</div>
+    </div>
+    <div class="learning-item reveal">
+      <div class="learning-num">07</div>
+      <div class="learning-title">Collaboration Multiplies Impact</div>
+      <div class="learning-desc">The best HR work I have been part of was always cross-functional. Partnering deeply with business teams, understanding their pressures and speaking their language is what takes HR from support function to strategic contributor.</div>
+    </div>
+    <div class="learning-item reveal">
+      <div class="learning-num">08</div>
+      <div class="learning-title">HR Must Evolve Beyond Transactions</div>
+      <div class="learning-desc">Compliance, paperwork and process are necessary but never sufficient. The modern HR professional is a culture keeper, an experience designer, a coach, a data interpreter and a business thinker all at once.</div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="reveal">
+    <div class="section-label">Voices</div>
+    <h2 class="section-title">What Others <em>Say</em></h2>
+    <div class="section-divider"></div>
+    <p class="section-lead">Recommendations from educators, mentors, leaders and colleagues who have worked alongside me.</p>
+  </div>
+
+  <div class="testimonials-carousel">
+
+    <div class="testimonial-card reveal">
+      <span class="quote-mark">"</span>
+      <div class="testimonial-text">Jaya stood out as a curious and diligent learner who consistently sought to deepen her understanding of concepts. Her respectful attitude, paired with a strong work ethic, made her a valued member of the class. With her critical thinking skills and eagerness to learn, I am confident she will excel in any professional setting.</div>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">N</div>
+        <div>
+          <div class="testimonial-name">Nikhil Maheshwari</div>
+          <div class="testimonial-role">Educator, Marketing &amp; Finance | 2 Decades Corporate Experience</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonial-card reveal">
+      <span class="quote-mark">"</span>
+      <div class="testimonial-text">Jaya has been phenomenal as a talent acquisition specialist, helping our business unit acquire talent with perfect match, cost efficiency and within short deadlines. She is very energetic, dedicated and a hard worker. She is a good team player and has been a great support to her managers.</div>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">S</div>
+        <div>
+          <div class="testimonial-name">Sasi Kumar S.K.</div>
+          <div class="testimonial-role">Senior Director, Digital Experience, iLink Systems</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonial-card reveal">
+      <span class="quote-mark">"</span>
+      <div class="testimonial-text">What truly stands out is her natural ability to connect with people effortlessly. As an HR professional, she brings not only strong people management skills but also genuine empathy and presence in every interaction. She has been mentoring me with such warmth and wisdom.</div>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">S</div>
+        <div>
+          <div class="testimonial-name">Swaati Deshmukh</div>
+          <div class="testimonial-role">AWS Volunteer, Cloud &amp; AI Skills</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonial-card reveal">
+      <span class="quote-mark">"</span>
+      <div class="testimonial-text">Jaya is a knowledgeable person and it is always a pleasure to work with her. During our tenure, she has always been enthusiastic, positive and focused towards work. Her communication and persuasion skills are indeed remarkable, and she brings genuine commitment to everything she undertakes.</div>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">S</div>
+        <div>
+          <div class="testimonial-name">Shobha Nawale (Girhe)</div>
+          <div class="testimonial-role">Direct Manager, iLink Digital</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonial-card reveal">
+      <span class="quote-mark">"</span>
+      <div class="testimonial-text">She is an independent thinker and is always seeking to learn new ideas and concepts. Her performance can be interpreted through her clear concepts and strong fundamentals, which have always enabled her to grasp new ideas with relative ease. She is a brilliant, sincere and industrious person with a great desire to succeed.</div>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">D</div>
+        <div>
+          <div class="testimonial-name">Dr. Mohammed Zeeshan Khan, PhD</div>
+          <div class="testimonial-role">Professor, Theory &amp; Practice Integration</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonial-card reveal">
+      <span class="quote-mark">"</span>
+      <div class="testimonial-text">She brings a rare combination of strategic awareness and genuine human connection to everything she does. In an industry that often defaults to process over people, Jaya consistently leads with empathy first, and the results speak for themselves. A thoughtful, credible and impactful HR professional.</div>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">J</div>
+        <div>
+          <div class="testimonial-name">Professional Colleague</div>
+          <div class="testimonial-role">HR Community</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-label">Let's Talk</div>
+  <h2 class="section-title reveal">Interested in <em>connecting?</em></h2>
+  <div class="contact-email reveal">
+    Reach me at <a href="mailto:upadhyay.jaya0426@gmail.com">upadhyay.jaya0426@gmail.com</a>
+  </div>
+  <div class="contact-buttons reveal">
+    <a href="https://www.linkedin.com/in/jaya-upadhyay2000" target="_blank" class="contact-btn">Connect on LinkedIn</a>
+    <a href="mailto:upadhyay.jaya0426@gmail.com" class="contact-btn outline">Send an Email</a>
+    <a href="#experience" class="contact-btn outline">View My Journey</a>
+  </div>
+  <div style="border-top: 1px solid rgba(181,144,154,0.2); padding-top: 3rem; max-width: 600px; margin: 0 auto;">
+    <p style="font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; font-style: italic; color: rgba(245,239,230,0.6); line-height: 1.7;">
+      "The best organizations are not built from strategies alone. They are built from the quality of attention paid to every single person within them."
+    </p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Jaya Upadhyay</div>
+  <div class="footer-copy">&copy; 2026 Jaya Upadhyay. People. Culture. Workplaces. Stories.</div>
+  <ul class="footer-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#blogs">Blogs</a></li>
+    <li><a href="https://www.linkedin.com/in/jaya-upadhyay2000" target="_blank">LinkedIn</a></li>
+    <li><a href="mailto:upadhyay.jaya0426@gmail.com">Email</a></li>
+  </ul>
+</footer>
+
+<script>
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => {
+          entry.target.classList.add('visible');
+        }, 80);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+
+  revealEls.forEach(el => observer.observe(el));
+
+  // Blog filter (visual only)
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    });
+  });
+</script>
+</body>
+</html>
